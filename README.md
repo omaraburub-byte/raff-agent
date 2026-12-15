@@ -4,8 +4,8 @@ Track 04 · Small & Medium Businesses · RoboCraft 2.0.0, Phase 2 prototype
 
 Raff is an AI agent on Telegram. The shop owner sends a photo of a book; the agent decides how to identify it (barcode/ISBN or cover/spine), looks it up in **real** book databases, checks that the result matches the photo, compares it with the shop's stock, and **stops for the owner's approval** before anything is saved. Customers ask the same bot «عندك …؟» and get answers from the approved stock, dated by the last shelf scan.
 
-- **Live bot:** `https://t.me/<YOUR_BOT_USERNAME>`  ← team fills in
-- **Stock sheet (read-only, see each saved record appear):** `<PUBLIC_VIEW_LINK_OF_THE_SHEET>`  ← team fills in
+- **Live bot:** https://t.me/raff_bookshop_demo_bot
+- **Stock sheet (read-only, see each saved record appear):** https://docs.google.com/spreadsheets/d/1mTZ4IDOyk1fOxAC5rKa3_3szctfM-BUT4C6bru1ferQ/edit?usp=sharing
 - **Live catalogue page (see the stock update after each approval):** https://n8n.metaservagentx.cloud/webhook/raff-catalogue
 - **Workflow file:** [`workflow/raff-agent.n8n.json`](workflow/raff-agent.n8n.json)
 
