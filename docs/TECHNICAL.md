@@ -4,10 +4,11 @@ Track 04 · Small & Medium Businesses · Phase 2 prototype
 
 ## 1. Architecture
 
-One n8n workflow (self-hosted n8n 2.14, on an always-on server), triggered by a Telegram bot. It routes each message:
+One n8n workflow (self-hosted n8n 2.14, on an always-on server), reached through a Telegram bot or a web app served by the same n8n. It routes each message:
 
 | Input | Path |
 | --- | --- |
+| **Web app** `/webhook/raff-app` | The same owner and customer flows in any browser, with no Telegram needed (Telegram is restricted on some networks in Jordan). The page calls n8n webhooks that run copies of the same agent, tools, approval step and sheet writes. |
 | **Photo link** (owner, fallback) | When photo uploads are slow or throttled, the owner sends a link to the image as text. The server downloads it and the **same** owner agent, tools and approval run. Added after Telegram media uploads were throttled on our network during testing. |
 | **Photo** (owner) | **Owner agent**: n8n AI Agent node with Gemini 3.5 Flash-Lite, which sees the photo. It plans its own steps and calls tools → returns a structured proposal → **owner approval** (Telegram buttons; the run pauses) → on approval, writes the stock row and an activity-log row → confirms. |
 | **Text** (customer) | **Customer agent**: Gemini + stock tool → reply dated by the last shelf scan → if the customer asks to reserve, **owner approval** → customer told the decision. |
