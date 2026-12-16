@@ -3373,6 +3373,17 @@
           }
         ]
       ]
+    },
+    "Web: ask (POST)": {
+      "main": [
+        [
+          {
+            "node": "Customer agent (web)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
