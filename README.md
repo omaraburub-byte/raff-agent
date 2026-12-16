@@ -8,7 +8,7 @@ Raff is an AI agent on Telegram. The shop owner sends a photo of a book; the age
 - **Telegram bot:** https://t.me/raff_bookshop_demo_bot
 - **Stock sheet (read-only, see each saved record appear):** https://docs.google.com/spreadsheets/d/1mTZ4IDOyk1fOxAC5rKa3_3szctfM-BUT4C6bru1ferQ/edit?usp=sharing
 - **Live catalogue page (see the stock update after each approval):** https://n8n.metaservagentx.cloud/webhook/raff-catalogue
-- **Demo video (real screen recording):** https://drive.google.com/file/d/1xF7lhZfj3V_Re45-M_RSSijwMS8g60fU/view?usp=sharing
+- **Demo video (real screen recording):** https://drive.google.com/file/d/1VObzlDfDEZZqA7R11kmMIKyCZ5p2Dxqo/view?usp=sharing
 - **Workflow file:** [`workflow/raff-agent.n8n.json`](workflow/raff-agent.n8n.json)
 
 ---
